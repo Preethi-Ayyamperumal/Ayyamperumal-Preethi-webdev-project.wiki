@@ -13,6 +13,6 @@
 2) click "search" glyphicon in navigation bar
 3) it will take the user to page with search box
 4) Type any products related to grocery Ex. Cake
-5) Products listed From Walmart "Lookup API' in Paginated fashion
+5) Products listed From Walmart "Search API' in Paginated fashion
 
  
